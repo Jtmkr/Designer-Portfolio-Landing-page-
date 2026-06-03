@@ -1,0 +1,370 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue', Helvetica, Arial, sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    background-color: #111;
+    width: 100%;
+    height: 100vh;
+    padding: 1rem;
+    gap: 1rem;
+    display: grid;
+    grid-template-rows: 17fr 17fr 17fr 17fr 32fr;
+    grid-template-columns: 20fr 20fr 20fr 20fr 20fr;
+    grid-template-areas:
+        "top-left1 top-left1 middle-top1 middle-top2 right-top1"
+        "top-left1 top-left1 middle-top1 middle-top2 right-top2"
+        "middle-left1 middle-left2 middle middle right-top2"
+        "middle-left1 middle-left2 middle middle right-top3"
+        "bottom-left1 bottom-left1 bottom-left1 right-top4 right-top4"
+    ;
+}
+
+main > div {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+/* ── BIO CARD ── */
+.top-left1 {
+    background-color: #1a1a1a;
+    grid-area: top-left1;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fff;
+}
+
+.bio-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6e6e6e, #3a3a3a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #fff;
+    flex-shrink: 0;
+}
+
+.bio-header-text h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.bio-header-text span {
+    font-size: 0.75rem;
+    color: #888;
+}
+
+.top-left1 h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #fff;
+    margin: 0.5rem 0;
+}
+
+.top-left1 p {
+    font-size: 0.78rem;
+    color: #888;
+    line-height: 1.6;
+}
+
+/* ── PORTRAIT ── */
+.middle-left1 {
+    background-color: #d4cfc9;
+    grid-area: middle-left1;
+}
+
+.middle-left1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+}
+
+/* ── TECH STACK ── */
+.middle-left2 {
+    background-color: #1a1a1a;
+    grid-area: middle-left2;
+    padding: 1.2rem;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.label {
+    font-size: 0.7rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.middle-left2 h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    margin-top: auto;
+}
+
+.tech-icon {
+    background-color: #2a2a2a;
+    border-radius: 0.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    aspect-ratio: 1.2;
+    color: #ccc;
+}
+
+/* ── LEARNING CARD ── */
+.bottom-left1 {
+    background-color: #1a1a1a;
+    grid-area: bottom-left1;
+    padding: 1.5rem;
+    color: #fff;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+
+
+.learning-content h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+}
+
+.learning-content p {
+    font-size: 0.75rem;
+    color: #888;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+/* .framer-btn {
+    width: 52px;
+    height: 52px;
+    background-color: #fff;
+    color: #111;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+    font-weight: bold;
+} */
+
+/* ── PHONE IMAGE ── */
+.middle-top1 {
+    background-color: #e8e6e2;
+    grid-area: middle-top1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.middle-top1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ── TABLET IMAGE ── */
+.middle-top2 {
+    background-color: #e8e6e2;
+    grid-area: middle-top2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.middle-top2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ── LAPTOP IMAGE ── */
+.middle {
+    background-color: #c8c5bf;
+    grid-area: middle;
+}
+
+.middle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    object-position: 20% 40%;
+}
+
+/* ── SOCIAL TOP ROW ── */
+.right-top1 {
+    background-color: #1a1a1a;
+    grid-area: right-top1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.75rem;
+}
+
+.social-icon {
+    width: 42px;
+    height: 42px;
+    background-color: #2a2a2a;
+    border-radius: 0.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.social-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.social-icon:hover {
+    background-color: #3a3a3a;
+    color: #fff;
+}
+
+/* ── SOCIAL ROW 2 + RESOURCES ── */
+.right-top2 {
+    background-color: #1a1a1a;
+    grid-area: right-top2;
+    padding: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.social-row2 {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.resources-card {
+    background-color: #222;
+    border-radius: 0.75rem;
+    padding: 0.9rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #fff;
+}
+
+.resources-card p {
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-top: 0.3rem;
+}
+
+.arrow-btn {
+    align-self: flex-end;
+    width: 30px;
+    height: 30px;
+    background-color: #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    color: #fff;
+    cursor: pointer;
+    margin-top: auto;
+}
+
+/* ── DARK MODE TOGGLE ── */
+.right-top3 {
+    background-color: #1a1a1a;
+    grid-area: right-top3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.toggle-btn {
+    width: 48px;
+    height: 48px;
+    background-color: #2a2a2a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.toggle-btn:hover {
+    background-color: #3a3a3a;
+}
+
+/* ── WORK TOGETHER ── */
+.right-top4 {
+    background-color: #1a1a1a;
+    grid-area: right-top4;
+    padding: 1.5rem;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.right-top4 h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0.3rem 0 0.5rem;
+}
+
+.right-top4 p {
+    font-size: 0.75rem;
+    color: #888;
+    line-height: 1.6;
+    flex: 1;
+}
